@@ -11,6 +11,7 @@ Tutor de programación con inteligencia artificial: chat explicativo, ejercicios
 | Año | 2026 |
 | Repositorios del trabajo | [C47-tutor-fp](https://github.com/cardel-trabajos-de-grado/C47-tutor-fp): tutor de programación funcional, versión descrita en el documento<br>[C47-code-tutor-ai](https://github.com/cardel-trabajos-de-grado/C47-code-tutor-ai): versión anterior, para varios lenguajes |
 | Repositorio original | [JuanLopezAranzazu/code-tutor-ai](https://github.com/JuanLopezAranzazu/code-tutor-ai) |
+| Versión en línea | https://cardel-trabajos-de-grado.github.io/C47-tutor-fp-web/ |
 
 ## De qué trata
 
